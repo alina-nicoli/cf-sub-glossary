@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map>
+  <title>Glossary</title>
+  <glossref keys="gl-sensor" href="entries/sensor.dita"/>
+  <glossref keys="gl-gateway" href="entries/gateway.dita"/>
+  <glossref keys="gl-telemetry" href="entries/telemetry.dita"/>
+</map>
